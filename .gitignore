@@ -1,0 +1,5 @@
+.venv/
+venv/
+data/
+*.parquet
+.ipynb_checkpoints/
